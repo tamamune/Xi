@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <title>SNS メディアダウンローダー</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="header">
+    <div class="title-row">
+      <span class="logo-icon">📥</span>
+      <h2>SNS メディア一覧</h2>
+      <button id="btnRescan" class="btn-icon" title="再スキャン">🔄</button>
+    </div>
+    <div id="statusInfo" class="status-info">検出中...</div>
+    
+    <div class="action-bar">
+      <div class="filter-group">
+        <button class="filter-btn active" data-filter="all">すべて</button>
+        <button class="filter-btn" data-filter="image">写真</button>
+        <button class="filter-btn" data-filter="video">動画</button>
+      </div>
+      <button id="btnDownloadAll" class="btn-primary" disabled>
+        ⚡ 一括ダウンロード
+      </button>
+    </div>
+  </div>
+
+  <div id="mediaContainer" class="media-container">
+    <div class="empty-state">
+      <p>ページ内の写真・動画を検索しています...</p>
+    </div>
+  </div>
+
+  <div class="footer">
+    <span id="footerText">X & Instagram ダウンローダー</span>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>
